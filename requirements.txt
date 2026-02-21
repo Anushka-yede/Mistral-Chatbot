@@ -10,4 +10,7 @@ faiss-cpu
 langchain-openai
 streamlit
 nltk
+
 langchain-ollama
+streamlit
+mistralai
